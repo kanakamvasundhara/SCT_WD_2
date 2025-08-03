@@ -1,0 +1,89 @@
+:root {
+  --background-color: #0f2027;
+  --card-color: #203a43;
+  --text-color: #ffffff;
+  --start-color: #28a745;
+  --stop-color: #dc3545;
+  --lap-color: #ffc107;
+  --reset-color: #007bff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.stopwatch-container {
+  background-color: var(--card-color);
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+.display {
+  font-size: 3rem;
+  font-weight: 300;
+  letter-spacing: 1.5px;
+  margin-bottom: 25px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.control-btn {
+  flex: 1 1 45%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.start-btn { background-color: var(--start-color); }
+.stop-btn { background-color: var(--stop-color); }
+.lap-btn { background-color: var(--lap-color); color: #000; }
+.reset-btn { background-color: var(--reset-color); }
+
+.control-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.control-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+}
+
+.lap-list {
+  list-style: none;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.lap-list li {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+}
